@@ -1,2 +1,3 @@
 - L'utilisation de records simplifie la définition des DTOs tout en gardant le code propre et immuable
 - MapStruct génère automatiquement les implémentations au moment de la compilation
+- `Logger.Level.FULL` permet un logging complet des requêtes/réponses, utile pour le debug 
